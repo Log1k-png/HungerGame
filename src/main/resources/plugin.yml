@@ -1,0 +1,13 @@
+name: ${project.name}
+version: '${project.version}'
+main: com.hungergame.HungerGame
+api-version: '1.21'
+description: Hunger Games plugin
+commands:
+    hg:
+        description: HungerGame base command
+        usage: /hg <subcommand>
+permissions:
+    hungergame.admin:
+        description: Access to arena setup and admin commands
+        default: op
